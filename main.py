@@ -1,6 +1,10 @@
 """Write the one-line entry for the song-on-repeat bounty."""
 
+import os
+import sys
 from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from verses import build_line
 
